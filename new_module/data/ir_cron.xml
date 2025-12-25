@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="check_if_expired" model="ir.cron">
+        <field name="name">Check product if expired</field>
+        <field name="model_id" ref="model_product_warranty"/>
+        <field name="state">code</field>
+        <field name="code">model.check_if_expired()</field>
+        <field name='interval_number'>1</field>
+        <field name='interval_type'>days</field>
+    </record>
+</odoo>
